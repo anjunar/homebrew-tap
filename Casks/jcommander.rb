@@ -1,10 +1,10 @@
-# Generated with JReleaser 1.27.0 at 2026-12-21T21:33:40.726406071Z
+# Generated with JReleaser 1.27.0 at 2026-12-24T03:28:49.194398676Z
 cask "jcommander" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.2"
-  sha256 arm:   "1819ec9fbb65f4a26a57e9abd6172ef253f3e3d8898d064d5e99309a1a4673b7",
-         intel: "c4c0fad9aee33f5cbb8652268e3512b95aea0559a0ba17625e1999275df98d6c"
+  version "1.1.0"
+  sha256 arm:   "798618f027889c3b3834fc34a98a1fcd245103019838d41ecb17b3623cf9da16",
+         intel: "2534da72e61e5635d890a49a22ccf31183063a56e0b3ed21eaca7a385512f1b6"
 
   url "https://github.com/anjunar/jcommander/releases/download/v#{version}/JCommander-#{version}-#{arch}.dmg"
   name "JCommander"
